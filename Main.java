@@ -4,41 +4,65 @@ public class Main {
 
     public static void main(String[] args){
 
-       //mad libs game
-
-        Scanner scanner = new Scanner (System.in);
-
-        String adjective1;
-        String noun1;
-        String adjective2;
-        String verb1;
-        String adjective3;
-
-        System.out.println("Enter an adjective (description)");
-        adjective1 = scanner.nextLine();
-
-        System.out.println("Enter a noun (animal/person)");
-        noun1 = scanner.nextLine();
-
-        System.out.println("Enter an adjective (description)");
-        adjective2 = scanner.nextLine();
-
-        System.out.println("Enter a verb ending with -ing (action) ");
-        verb1 = scanner.nextLine();
-
-        System.out.println("Enter an adjective (description)");
-        adjective3 = scanner.nextLine();
-
-        System.out.println("\nToday i went to a " +  adjective1 + " zoo ");
-        System.out.println("In an exhibit, i saw a " + noun1 + "." );
-        System.out.println(noun1 + " Was " + adjective2 + " and " + verb1 + "!");
-        System.out.println("I was " + adjective3 + "!");
+     Scanner scanner = new Scanner(System.in);
 
 
+     int age;
+     String name;
+     boolean isStudent;
+
+     System.out.print("enter your name:");
+      name = scanner.nextLine();
+
+     System.out.print("Enter  your age: ");
+     age = scanner.nextInt();
+
+     System.out.print("Are you a student? (true/false");
+     isStudent = scanner.nextBoolean();
+
+     //group 1
+    if(name.isEmpty()){  //  name.isEmpty() checks to see if u just pressed spacebar and nothing
+
+        System.out.print("you didnt enter your name ");
+
+    }
+
+    else{
+        System.out.print("sup " + name + " !");
+    }
+
+    //group 2
+     if(age>=65){
+         System.out.println("you are an senior");
+     }
+     else if(age>=18){
+             System.out.println("ur a adult");
+
+     }
+     else if(age<0){
+
+         System.out.println("you havent been born yet");
+     }
+
+     else if(age == 0){
+         System.out.println("you are a baby");
+     }
+     else{
+         System.out.println("ur a child");
+     }
 
 
-        scanner.close();
+     //group 3
 
+        if(isStudent){
+            System.out.print("You are a student");
+        }
 
+        else{
+
+            System.out.print("your not a student");
+        }
+
+     scanner.close();
     }
 }
